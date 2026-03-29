@@ -1,0 +1,23 @@
+{
+  "name": "model-crawler",
+  "version": "2.0.0",
+  "description": "LLM Model Metadata Crawler",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "crawl": "tsx src/index.ts crawl",
+    "discover": "tsx src/index.ts discover",
+    "build": "tsc",
+    "test": "tsx src/index.ts crawl --provider openai --model gpt-4o --dry-run"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
